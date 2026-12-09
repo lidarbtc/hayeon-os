@@ -224,6 +224,49 @@
       ]
     },
     {
+      "content": "rinchitect was here (≧∀≦)ゞ",
+      "created_at": 1796825118,
+      "id": "000001bf4f3935ee844f05471b9ffa92341a35b4cd9fe53cae2a81dc56f71ce5",
+      "kind": 30078,
+      "pubkey": "4e3ba38ef9e753e2c7fe60267ef4fe1dddd0f582a97fd18dfa2463d9ab9e813f",
+      "sig": "e7aaba82b44d30c2317c0d0ab6fe0da2728f7510c9e203aedb83cca1b6bdb930bc95782562f8c5247c01fcc3e367d2d7774305adc9d5eb0714cbb7f799655328",
+      "tags": [
+        [
+          "d",
+          "hayeon-os-guestbook:309bf5a9f32e"
+        ],
+        [
+          "t",
+          "hayeon-os-guestbook"
+        ],
+        [
+          "name",
+          "rinchitect"
+        ],
+        [
+          "color",
+          "mint"
+        ],
+        [
+          "client",
+          "HaYeon OS"
+        ],
+        [
+          "r",
+          "https://hayeon.eth.link"
+        ],
+        [
+          "r",
+          "https://github.com/lidarbtc/hayeon-os"
+        ],
+        [
+          "nonce",
+          "38144",
+          "16"
+        ]
+      ]
+    },
+    {
       "content": "",
       "created_at": 1794666294,
       "id": "e52bcd211327ef72454d805141db3381bb11ef34cdb558dcb994ef3556d44633",
