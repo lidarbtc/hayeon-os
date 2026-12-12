@@ -1086,6 +1086,49 @@
           "16"
         ]
       ]
+    },
+    {
+      "content": "hedgehogholic_js was here",
+      "created_at": 1797071163,
+      "id": "00002b8ede2e01974b628f9b33d220058c7806fb1c49104c0be7ac3411839536",
+      "kind": 30078,
+      "pubkey": "f47fc891024dacf4584156acbc3c16e99c4bfd045e518891c23faef4d08fff32",
+      "sig": "752d24833a57074a77edf2c7adb2e098cab2ef7d1656b2537c84dd346582a251fd2d37337125df8b8bb7cbf15f09412b7a8651a49129d26046cf5c582a1dad78",
+      "tags": [
+        [
+          "d",
+          "hayeon-os-guestbook:38249d84dc6d"
+        ],
+        [
+          "t",
+          "hayeon-os-guestbook"
+        ],
+        [
+          "name",
+          ""
+        ],
+        [
+          "color",
+          "mint"
+        ],
+        [
+          "client",
+          "HaYeon OS"
+        ],
+        [
+          "r",
+          "https://hayeon.eth.link"
+        ],
+        [
+          "r",
+          "https://github.com/lidarbtc/hayeon-os"
+        ],
+        [
+          "nonce",
+          "63746",
+          "16"
+        ]
+      ]
     }
   ]
 }
